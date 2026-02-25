@@ -10,7 +10,7 @@ class TokenManager {
         this.userMap = {}; // K:name V:DBitem
         this.userDAO = userDAO;
         this.syncDatabase();
-        setTimeout(this.cleanExpiredToken, 10000);
+        setInterval(this.cleanExpiredToken, 10000);
     }
 
     /**
