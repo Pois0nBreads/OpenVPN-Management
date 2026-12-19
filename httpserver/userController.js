@@ -220,8 +220,8 @@ class UserController {
                 let username = req.body.username;
                 if (username == null || username == '')
                     throw new Error('username 不能为空');
-                if (username.length < 5)
-                    throw new Error('username 不能小于4位');
+                if (username.length < 4)
+                    throw new Error('username 不能小于3位');
                 if (!isValidUserName(username))
                     throw new Error('username 只允许包含英文大小写和数字');
 
