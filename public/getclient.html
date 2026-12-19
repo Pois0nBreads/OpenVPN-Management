@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VPN管理系统</title>
+    <!-- Bootstrap 3 CSS -->
+    <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+    <style>
+        /* 仅添加必要的对齐样式和进度条调整 */
+        .navbar .container {
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+
+        body {
+            padding-top: 50px;
+        }
+
+        .progress {
+            margin-bottom: 5px;
+            height: 10px;
+        }
+
+        .progress-info {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 深色导航栏 -->
+    <nav class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header">
+                <a class="navbar-brand" href="#">OpenVPN 客户端下载</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- 主内容区 - 浅色背景 -->
+    <div class="container">
+        <br/>
+
+        <!-- Windows 客户端 -->
+        <div class="panel panel-default">
+            <div class="panel-heading clearfix">
+                <h2 class="panel-title pull-left" style="margin-top: 10px;">Windows 客户端</h2>
+            </div>
+            <div class="panel-body">
+                <table class="table table-bordered ">
+                    <thead>
+                        <tr>
+                            <td width="5%">编号</td>
+                            <td>文件名</td>
+                            <td width="18%">备注</td>
+                            <td width="10%">体系结构</td>
+                            <td width="10%">版本</td>
+                        </tr>
+                        <tr>
+                            <td >1</td>
+                            <td><a href="/binary/openvpn-install-2.4.9-I601-Win7.exe" download>openvpn-install-2.4.9-I601-Win7.exe</a></td>
+                            <td >适用于Win7</td>
+                            <td >X86</td>
+                            <td >2.4.9 I601</td>
+                        </tr>
+                        <tr>
+                            <td >2</td>
+                            <td><a href="/binary/openvpn-install-2.4.9-I601-Win10.exe" download>openvpn-install-2.4.9-I601-Win10.exe</a></td>
+                            <td >适用于Win10</td>
+                            <td >X86</td>
+                            <td >2.4.9 I601</td>
+                        </tr>
+                        <tr>
+                            <td >3</td>
+                            <td><a href="/binary/OpenVPN-2.5.3-I601-arm64.msi" download>OpenVPN-2.5.3-I601-arm64.msi</a></td>
+                            <td >适用于Win10 ARM</td>
+                            <td >ARM64</td>
+                            <td >2.5.3 I601</td>
+                        </tr>
+                    </thead>
+                    <tbody id="roleList">
+                    </tbody>
+
+                </table>
+            </div>
+        </div>
+        
+        <br/>
+        
+        <!-- Android 客户端 -->
+        <div class="panel panel-default">
+            <div class="panel-heading clearfix">
+                <h2 class="panel-title pull-left" style="margin-top: 10px;">Android 客户端</h2>
+            </div>
+            <div class="panel-body">
+                <table class="table table-bordered ">
+                    <thead>
+                        <tr>
+                            <td width="5%">编号</td>
+                            <td>文件名</td>
+                            <td width="18%">备注</td>
+                            <td width="10%">体系结构</td>
+                            <td width="10%">版本</td>
+                        </tr>
+                        <tr>
+                            <td >1</td>
+                            <td><a href="/binary/ics-openvpn-0.7.69.apk" download>ics-openvpn-0.7.69.apk</a></td>
+                            <td >适用于Android跨平台</td>
+                            <td >Universal</td>
+                            <td >0.7.69</td>
+                        </tr>
+                    </thead>
+                    <tbody id="roleList">
+                    </tbody>
+
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
